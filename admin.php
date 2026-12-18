@@ -7,6 +7,7 @@ $admin = requireAdmin();
 $pdo = getDB();
 
 ## update 1
+
 // Handle POST actions: approve, reject, mark_returned, add_book
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     verifyCsrf();

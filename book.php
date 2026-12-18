@@ -11,6 +11,7 @@ if ($bookId <= 0) {
     header('Location: index.php');
     exit;
 }
+## update 2
 
 $stmt = $pdo->prepare('SELECT * FROM books WHERE id = ? LIMIT 1');
 $stmt->execute([$bookId]);
