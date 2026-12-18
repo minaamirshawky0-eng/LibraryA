@@ -1,0 +1,19 @@
+$kind: http-request
+url: "{{base_url}}/books.php"
+method: POST
+headers:
+  Content-Type: application/json
+  Authorization: Bearer {{admin_token}}
+body:
+  type: text
+  content: |-
+    {
+      "title": "Domain-Driven Design",
+      "author": "Eric Evans",
+      "category": "Programming & Tech",
+      "isbn": "978-0321125217",
+      "description": "Tackling complexity in the heart of software.",
+      "total_copies": 3,
+      "cover_color": "#1D3557"
+    }
+order: 4000

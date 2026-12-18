@@ -1,0 +1,6 @@
+$kind: http-request
+url: "{{base_url}}/notifications.php"
+method: GET
+headers:
+  Authorization: Bearer {{user_token}}
+order: 4000

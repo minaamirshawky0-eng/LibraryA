@@ -1,0 +1,14 @@
+$kind: http-request
+url: "{{base_url}}/admin_requests.php"
+method: POST
+headers:
+  Content-Type: application/json
+  Authorization: Bearer {{admin_token}}
+body:
+  type: text
+  content: |-
+    {
+      "request_id": {{last_request_id}},
+      "action": "mark_returned"
+    }
+order: 4000

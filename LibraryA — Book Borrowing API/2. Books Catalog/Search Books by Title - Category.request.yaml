@@ -1,0 +1,9 @@
+$kind: http-request
+name: Search Books by Title / Category
+url: "{{base_url}}/books.php?q=Clean&category=Programming%20%26%20Tech&availability=available"
+method: GET
+queryParams:
+  q: Clean
+  category: Programming & Tech
+  availability: available
+order: 2000

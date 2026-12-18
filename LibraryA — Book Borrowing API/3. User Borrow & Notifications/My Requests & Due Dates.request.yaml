@@ -1,0 +1,8 @@
+$kind: http-request
+url: "{{base_url}}/requests.php?status=all"
+method: GET
+headers:
+  Authorization: Bearer {{user_token}}
+queryParams:
+  status: all
+order: 2000

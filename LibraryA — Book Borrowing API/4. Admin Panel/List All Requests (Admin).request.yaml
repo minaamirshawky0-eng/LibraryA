@@ -1,0 +1,8 @@
+$kind: http-request
+url: "{{base_url}}/admin_requests.php?status=pending"
+method: GET
+headers:
+  Authorization: Bearer {{admin_token}}
+queryParams:
+  status: pending
+order: 1000

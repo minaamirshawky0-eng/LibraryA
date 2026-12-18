@@ -1,0 +1,10 @@
+$kind: http-request
+name: http://localhost/LibraryA/api/books.php
+description: ""
+url: http://localhost/LibraryA/api/books.php
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: "{{auth_secret_1ak8}}"
+order: 1000

@@ -1,0 +1,7 @@
+$kind: collection
+description: Complete REST API collection for LibraryA (Register, Login, Books Search, Borrow/Reserve, Admin Approve/Reject/Return, Notifications).
+variables:
+  base_url: http://localhost/libraryA/api
+  user_token: ""
+  admin_token: ""
+  last_request_id: "1"

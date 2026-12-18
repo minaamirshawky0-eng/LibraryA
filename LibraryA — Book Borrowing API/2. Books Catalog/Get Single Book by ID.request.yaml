@@ -1,0 +1,6 @@
+$kind: http-request
+url: "{{base_url}}/books.php?id=1"
+method: GET
+queryParams:
+  id: "1"
+order: 3000

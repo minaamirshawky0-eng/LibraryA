@@ -1,0 +1,13 @@
+# Use this workspace to collaborate
+workspace:
+  id: 5bf3c0fa-4d6d-4d31-8fb7-6804e504b728
+
+localResources:
+  collections:
+    - ../LibraryA — Book Borrowing API
+
+# Each entry here maps a local resource to one or more corresponding objects in Postman Cloud
+
+cloudResources:
+  collections:
+    ../LibraryA — Book Borrowing API: a7f1b4c0-1122-4a8e-9b10-librarya0001

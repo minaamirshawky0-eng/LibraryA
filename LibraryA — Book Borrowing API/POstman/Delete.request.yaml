@@ -1,0 +1,11 @@
+$kind: http-request
+description: ""
+url: http://localhost/LibraryA/api/books.php?id=48
+method: DELETE
+queryParams:
+  id: "48"
+auth:
+  type: bearer
+  credentials:
+    token: "{{auth_secret_1ak8}}"
+order: 3000
